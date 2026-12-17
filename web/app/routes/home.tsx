@@ -54,6 +54,18 @@ export default function Home({ loaderData }: Route.ComponentProps) {
             <CopyInstall className="max-sm:hidden" />
           </>
         }
+        note={
+          <>
+            Or{' '}
+            <a
+              href="https://socialistic.ai/en/skill/woolly-d29603?utm_source=github&utm_medium=host_page&utm_campaign=20261213-static-page-skill-creators&utm_content=hyperlink"
+              className="font-semibold text-[var(--accent)] hover:text-[var(--ink)]"
+            >
+              try checking a CLAUDE.md in your browser
+            </a>{' '}
+            before installing locally.
+          </>
+        }
       />
       <WorksWith />
       <BuiltFor />

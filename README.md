@@ -38,7 +38,7 @@ Checked 1857 lines in AGENTS.md (3 files), .github/copilot-instructions.md, Clau
 62 lines name code that's gone. Your agents still read them as true.
 ```
 
-`woolly check --fix` rewrites renamed names and moved paths for you. On Windows, install with `irm https://usewoolly.com/install.ps1 | iex`. [Check your agent files](https://usewoolly.com/docs/memory-files)
+`woolly check --fix` rewrites renamed names and moved paths for you. On Windows, install with `irm https://usewoolly.com/install.ps1 | iex`. [Check your agent files](https://usewoolly.com/docs/memory-files) · [Try checking a CLAUDE.md in your browser](https://socialistic.ai/en/skill/woolly-d29603?utm_source=github&utm_medium=readme&utm_campaign=20261213-static-page-skill-creators&utm_content=hyperlink)
 
 ## The problem
 
